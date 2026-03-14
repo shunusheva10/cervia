@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cervia — Найти клинику для вакцинации и обследования</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="clinics">
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">Cervia</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html#hero" class="nav-link" data-i18n="nav.home"
+            >Главная</a
+          >
+          <a href="test.html" class="nav-link" data-i18n="nav.test">Тест</a>
+          <a href="science.html" class="nav-link" data-i18n="nav.science"
+            >Наука</a
+          >
+        </nav>
+        <div class="lang-switcher" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="kz">KZ</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="section-title" data-i18n="clinicsPage.title">
+              Найти клинику для вакцинации и обследования
+            </h1>
+            <p class="section-subtitle" data-i18n="clinicsPage.subtitle">
+              Используйте интерактивную карту, чтобы найти клиники в Казахстане,
+              где потенциально можно пройти вакцинацию против ВПЧ и обследование
+              шейки матки.
+            </p>
+          </div>
+
+          <div class="map-section">
+            <p class="map-note" data-i18n="clinicsPage.note">
+              При разрешении доступа к геолокации карта приблизится к вашему
+              региону. Данные о клиниках приведены для демонстрации и не
+              заменяют официальные реестры медицинских организаций.
+            </p>
+            <div id="map" aria-label="Clinic map"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Cervia</span>
+          <p class="footer-text" data-i18n="footer.tagline">
+            Цифровая платформа для профилактики женского здоровья.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-text" data-i18n="footer.contact">
+            Контакт для партнёров: hello@cervia.health
+          </p>
+          <p class="footer-text footer-copy">
+            © <span id="year"></span> Cervia.
+            <span data-i18n="footer.rights">Все права защищены.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cervia — Профилактика рака шейки матки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="index">
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">Cervia</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html#hero" class="nav-link" data-i18n="nav.home"
+            >Главная</a
+          >
+          <a href="test.html" class="nav-link" data-i18n="nav.test">Тест</a>
+          <a href="science.html" class="nav-link" data-i18n="nav.science"
+            >Наука</a
+          >
+        </nav>
+        <div class="lang-switcher" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="kz">KZ</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="hero-title">Cervia</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Цифровая платформа для профилактики рака шейки матки и повышения
+              осведомленности о ВПЧ
+            </p>
+            <div class="hero-actions">
+              <a
+                href="test.html"
+                class="btn btn-primary"
+                data-i18n="hero.cta"
+              >
+                Пройти тест на риск ВПЧ
+              </a>
+            </div>
+            <p class="hero-note" data-i18n="hero.note">
+              Cervia не заменяет консультацию врача. Платформа помогает
+              повысить осведомленность, особенно в странах, где рак шейки матки
+              остаётся одной из ведущих причин заболеваемости.
+            </p>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-blob hero-blob-main"></div>
+            <div class="hero-blob hero-blob-secondary"></div>
+            <div class="hero-illustration-card">
+              <span class="pill pill-accent">Femtech</span>
+              <div class="hero-illustration-text">
+                <span class="hero-illustration-label">Focus</span>
+                <span class="hero-illustration-value">HPV &amp; screening</span>
+              </div>
+              <div class="hero-stats">
+                <div class="hero-stat">
+                  <span class="hero-stat-label">Kazakhstan</span>
+                  <span class="hero-stat-value"
+                    >#2 cancer in women</span
+                  >
+                </div>
+                <div class="hero-stat">
+                  <span class="hero-stat-label">Goal</span>
+                  <span class="hero-stat-value">Early prevention</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistics with counters -->
+      <section class="section section-alt" id="stats">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="stats.title">
+              Почему важно действовать сейчас
+            </h2>
+            <p class="section-subtitle" data-i18n="stats.subtitle">
+              Во всём мире и в Казахстане рак шейки матки остаётся одной из
+              наиболее распространённых причин онкологических заболеваний у
+              женщин. Осведомлённость и профилактика могут изменить эту
+              статистику
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-group">
+              <p class="stat-group-label" data-i18n="stats.global">
+                Мир
+              </p>
+              <div class="stat-cards">
+                <article class="stat-card">
+                  <p class="stat-number">
+                    <span
+                      class="counter"
+                      data-counter
+                      data-counter-to="600000"
+                    ></span>
+                    <span class="stat-suffix">+</span>
+                  </p>
+                  <p class="stat-label" data-i18n="stats.globalCases">
+                    новых случаев рака шейки матки в год
+                  </p>
+                </article>
+                <article class="stat-card">
+                  <p class="stat-number">
+                    <span
+                      class="counter"
+                      data-counter
+                      data-counter-to="340000"
+                    ></span>
+                    <span class="stat-suffix">+</span>
+                  </p>
+                  <p class="stat-label" data-i18n="stats.globalDeaths">
+                    смертей в год
+                  </p>
+                </article>
+                <article class="stat-card">
+                  <p class="stat-number">
+                    <span
+                      class="counter"
+                      data-counter
+                      data-counter-to="99"
+                    ></span>
+                    <span class="stat-suffix">%</span>
+                  </p>
+                  <p class="stat-label" data-i18n="stats.hpvShare">
+                    случаев рака шейки матки связаны с ВПЧ
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="stat-group">
+              <p class="stat-group-label" data-i18n="stats.kz">
+                Казахстан
+              </p>
+              <div class="stat-focus-card">
+                <p class="stat-focus-title" data-i18n="stats.kzTitle">
+                  Рак шейки матки — второй по распространённости рак среди
+                  женщин в Казахстане.
+                </p>
+                <p class="stat-focus-text" data-i18n="stats.kzText">
+                  Это значит, что у тысяч женщин есть шанс предотвратить
+                  заболевание, если вовремя пройти вакцинацию против ВПЧ и
+                  регулярный скрининг.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why prevention matters -->
+      <section class="section" id="why">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="why.title">
+              Почему профилактика ВПЧ имеет значение
+            </h2>
+            <p class="section-subtitle" data-i18n="why.subtitle">
+              Профилактика рака шейки матки строится на трёх ключевых
+              столпах — вакцинации против ВПЧ, регулярном скрининге и раннем
+              выявлении изменений.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="info-card">
+              <div class="info-icon">
+                <span class="icon-circle">💉</span>
+              </div>
+              <h3 class="info-title" data-i18n="why.vaccination.title">
+                Вакцинация против ВПЧ
+              </h3>
+              <p class="info-text" data-i18n="why.vaccination.text">
+                Вакцина против ВПЧ снижает риск развития предраковых изменений и
+                рака шейки матки. Чем раньше сделана вакцинация, тем выше
+                защита.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <span class="icon-circle">🔍</span>
+              </div>
+              <h3 class="info-title" data-i18n="why.screening.title">
+                Регулярный скрининг
+              </h3>
+              <p class="info-text" data-i18n="why.screening.text">
+                ПАП‑тест и тест на ВПЧ помогают обнаружить изменения до того,
+                как они превратятся в рак. Регулярные визиты к гинекологу
+                — ключ к раннему выявлению.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <span class="icon-circle">❤️</span>
+              </div>
+              <h3 class="info-title" data-i18n="why.early.title">
+                Раннее выявление
+              </h3>
+              <p class="info-text" data-i18n="why.early.text">
+                Большинство случаев рака шейки матки можно предотвратить или
+                вылечить на ранних стадиях. Информация и своевременные шаги
+                спасают жизни.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission -->
+      <section class="section section-soft" id="mission">
+        <div class="container mission-grid">
+          <div class="mission-content">
+            <h2 class="section-title" data-i18n="mission.title">
+              Наша миссия
+            </h2>
+            <p class="section-subtitle" data-i18n="mission.text">
+              Наша миссия — снизить распространённость рака шейки матки в
+              Казахстане и по всему миру через образование, профилактику и
+              цифровые технологии. Мы помогаем женщинам и клиникам принимать
+              решения, основанные на данных.
+            </p>
+          </div>
+          <div class="mission-card">
+            <p class="mission-tag" data-i18n="mission.tag">
+              Femtech / Digital health
+            </p>
+            <ul class="mission-list">
+              <li data-i18n="mission.point1">
+                Повышение осведомлённости о ВПЧ и раке шейки матки.
+              </li>
+              <li data-i18n="mission.point2">
+                Поддержка программ вакцинации и скрининга.
+              </li>
+              <li data-i18n="mission.point3">
+                Цифровые инструменты для напоминаний и коммуникации с
+                пациентками.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section">
+        <div class="container">
+          <div class="cta-block">
+            <h2 class="cta-title" data-i18n="cta.title">
+              Возьмите контроль над своим здоровьем уже сегодня
+            </h2>
+            <p class="cta-text" data-i18n="cta.text">
+              Пройдите короткий тест на осведомлённость о риске ВПЧ и узнайте,
+              какие шаги помогут вам защитить себя.
+            </p>
+            <a
+              href="test.html"
+              class="btn btn-primary"
+              data-i18n="cta.button"
+            >
+              Начать тест на риск ВПЧ
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Cervia</span>
+          <p class="footer-text" data-i18n="footer.tagline">
+            Цифровая платформа для профилактики женского здоровья.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-text" data-i18n="footer.contact">
+            Контакт для партнёров: hello@cervia.health
+          </p>
+          <p class="footer-text footer-copy">
+            © <span id="year"></span> Cervia.
+            <span data-i18n="footer.rights">Все права защищены.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

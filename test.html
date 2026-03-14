@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cervia — Тест осведомлённости о риске ВПЧ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="test">
+    <header class="header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">Cervia</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html#hero" class="nav-link" data-i18n="nav.home"
+            >Главная</a
+          >
+          <a href="test.html" class="nav-link nav-link-active" data-i18n="nav.test"
+            >Тест</a
+          >
+          <a href="science.html" class="nav-link" data-i18n="nav.science"
+            >Наука</a
+          >
+        </nav>
+        <div class="lang-switcher" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="kz">KZ</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="section-title" data-i18n="test.title">
+              Тест осведомлённости о риске ВПЧ
+            </h1>
+            <p class="section-subtitle" data-i18n="test.subtitle">
+              Ответьте на несколько вопросов о профилактике ВПЧ, чтобы узнать
+              свой уровень осведомлённости и получить рекомендации по
+              дальнейшим шагам.
+            </p>
+          </div>
+
+          <div class="test-shell">
+            <div class="test-progress">
+              <div class="test-progress-top">
+                <span
+                  class="test-progress-label"
+                  id="test-progress-label"
+                  data-i18n="test.progressLabel"
+                  >Вопрос 1 из 6</span
+                >
+              </div>
+              <div class="test-progress-bar">
+                <div
+                  class="test-progress-bar-fill"
+                  id="test-progress-bar-fill"
+                ></div>
+              </div>
+            </div>
+
+            <form class="test-form" id="hpv-test-form">
+              <!-- Step 1 -->
+              <div class="test-step active" data-step="1">
+                <h3 class="question-title" data-i18n="test.q1.question">
+                  1. Ваш возраст
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q1"
+                      value="under25"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q1.opt1">До 25 лет</span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q1"
+                      value="25-35"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q1.opt2">25–35 лет</span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q1"
+                      value="over35"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q1.opt3">Старше 35 лет</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="test-step" data-step="2">
+                <h3 class="question-title" data-i18n="test.q2.question">
+                  2. Статус вакцинации против ВПЧ
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q2"
+                      value="full"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q2.opt1">
+                      Полностью привита(‑а) против ВПЧ
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q2"
+                      value="partial"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q2.opt2">
+                      Начата вакцинация, но не завершена / не уверена в
+                      статусе
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q2"
+                      value="none"
+                      data-score="0"
+                    />
+                    <span data-i18n="test.q2.opt3">
+                      Не привита(‑а) или не знаю
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="test-step" data-step="3">
+                <h3 class="question-title" data-i18n="test.q3.question">
+                  3. Когда вы в последний раз были у гинеколога?
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q3"
+                      value="year"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q3.opt1">
+                      В течение последнего года
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q3"
+                      value="twoYears"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q3.opt2">
+                      Более года, но менее трёх лет назад
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q3"
+                      value="long"
+                      data-score="0"
+                    />
+                    <span data-i18n="test.q3.opt3">
+                      Очень давно или никогда не была
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="test-step" data-step="4">
+                <h3 class="question-title" data-i18n="test.q4.question">
+                  4. История ПАП‑теста (мазок на онкоцитологию)
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q4"
+                      value="regular"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q4.opt1">
+                      Прохожу ПАП‑тест регулярно по рекомендации врача
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q4"
+                      value="once"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q4.opt2">
+                      Делала(‑а) один или два раза, давно
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q4"
+                      value="never"
+                      data-score="0"
+                    />
+                    <span data-i18n="test.q4.opt3">
+                      Никогда не делала(‑а) или не знаю, что это такое
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 5 -->
+              <div class="test-step" data-step="5">
+                <h3 class="question-title" data-i18n="test.q5.question">
+                  5. Насколько хорошо вы понимаете, что такое ВПЧ?
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q5"
+                      value="good"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q5.opt1">
+                      Хорошо понимаю, читала(‑а) достоверные источники
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q5"
+                      value="some"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q5.opt2">
+                      Что‑то слышала(‑а), но знаний мало
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q5"
+                      value="low"
+                      data-score="0"
+                    />
+                    <span data-i18n="test.q5.opt3">
+                      Практически ничего не знаю о ВПЧ
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 6 -->
+              <div class="test-step" data-step="6">
+                <h3 class="question-title" data-i18n="test.q6.question">
+                  6. Как часто вы проходите общие профилактические осмотры?
+                </h3>
+                <div class="options-grid">
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q6"
+                      value="regular"
+                      data-score="2"
+                    />
+                    <span data-i18n="test.q6.opt1">
+                      Регулярно (раз в год или чаще)
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q6"
+                      value="sometimes"
+                      data-score="1"
+                    />
+                    <span data-i18n="test.q6.opt2">
+                      Иногда, когда есть повод
+                    </span>
+                  </label>
+                  <label class="option">
+                    <input
+                      type="radio"
+                      name="q6"
+                      value="never"
+                      data-score="0"
+                    />
+                    <span data-i18n="test.q6.opt3">
+                      Практически не прохожу профилактические осмотры
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="test-actions-row">
+                <button
+                  type="button"
+                  class="btn btn-outline"
+                  id="btn-prev"
+                  data-i18n="test.prev"
+                >
+                  Назад
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  id="btn-next"
+                  data-i18n="test.next"
+                >
+                  Далее
+                </button>
+              </div>
+              <p class="test-disclaimer" data-i18n="test.disclaimer">
+                Тест носит информационный характер и не является медицинским
+                заключением. Для оценки индивидуальных рисков обратитесь к
+                врачу.
+              </p>
+            </form>
+
+            <div class="result-wrapper" id="test-result" hidden>
+              <div class="result-card" id="result-card">
+                <p class="result-label" data-i18n="test.result.yourLevel">
+                  Ваш уровень осведомлённости
+                </p>
+                <h3 class="result-title" id="result-level"></h3>
+                <p class="result-text" id="result-message"></p>
+                <div class="result-actions">
+                  <a
+                    href="science.html"
+                    class="btn btn-outline"
+                    data-i18n="test.result.learnMore"
+                  >
+                    Узнать больше о раке шейки матки
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-outline"
+                    data-i18n="test.result.findClinic"
+                    data-open-clinics="true"
+                  >
+                    Найти клинику
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="btn-retake"
+                    data-i18n="test.result.retake"
+                  >
+                    Пройти тест ещё раз
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Cervia</span>
+          <p class="footer-text" data-i18n="footer.tagline">
+            Цифровая платформа для профилактики женского здоровья.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-text" data-i18n="footer.contact">
+            Контакт для партнёров: hello@cervia.health
+          </p>
+          <p class="footer-text footer-copy">
+            © <span id="year"></span> Cervia.
+            <span data-i18n="footer.rights">Все права защищены.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
